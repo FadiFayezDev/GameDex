@@ -6,6 +6,14 @@ A desktop app for managing your personal game library — cover art, trailers, s
 
 ---
 
+## 🎬 Live Demo & Walkthrough
+
+[![GameDex Demo Video](https://img.youtube.com/vi/wQ3GE3jjXrs/maxresdefault.jpg)](https://youtu.be/wQ3GE3jjXrs)
+
+> 👈 **[Click here to watch the full architecture & live demo on YouTube](https://youtu.be/wQ3GE3jjXrs)**
+
+---
+
 ## Source Code
 
 | | Repository |
